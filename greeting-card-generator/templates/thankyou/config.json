@@ -1,0 +1,42 @@
+{
+    "occasion": {
+        "x": 0,
+        "y": 350,
+        "max_width": 1080,
+        "max_height": 100,
+        "font_color": "#44403c",
+        "default_font_size": 60,
+        "align": "center",
+        "font_path": "arial.ttf"
+    },
+    "recipient_name": {
+        "x": 0,
+        "y": 480,
+        "max_width": 1080,
+        "max_height": 120,
+        "font_color": "#1c1917",
+        "default_font_size": 90,
+        "align": "center",
+        "font_path": "Pacifico-Regular.ttf"
+    },
+    "message": {
+        "x": 150,
+        "y": 650,
+        "max_width": 780,
+        "max_height": 300,
+        "font_color": "#57534e",
+        "default_font_size": 45,
+        "align": "center",
+        "font_path": "DancingScript-Regular.ttf"
+    },
+    "sender_name": {
+        "x": 0,
+        "y": 950,
+        "max_width": 1080,
+        "max_height": 80,
+        "font_color": "#a8a29e",
+        "default_font_size": 35,
+        "align": "center",
+        "font_path": "arial.ttf"
+    }
+}
